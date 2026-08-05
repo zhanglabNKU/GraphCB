@@ -1,0 +1,21 @@
+name: graphcb
+channels:
+  - dglteam/label/cu113
+  - pytorch
+  - defaults
+  - conda-forge
+
+dependencies:
+  - python=3.8.13
+  - pip=21.2.2
+  - numpy=1.21.5
+  - scipy=1.7.3
+  - pandas=1.4.2
+  - scikit-learn=1.0.2
+  - pyyaml=5.4.1
+  - tqdm=4.64.0
+  - pytorch=1.10.0
+  - cudatoolkit=11.3.1
+  - dgl=1.0.1.cu113
+  - pip:
+      - configargparse==1.5.3
